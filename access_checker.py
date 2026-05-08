@@ -32,6 +32,8 @@ role = input("Please enter your role (Visitor, Admin, Employee): ").lower()
 clearance_level = input("Please enter your clearance level (1-5): ")
 time_of_day = input("Please enter the time of day (Morning, Afternoon, Night): ").lower()
 
+# processes
+
 
 # Input validation for clearance level
 clearance_level_is_valid = clearance_level.isdigit()
