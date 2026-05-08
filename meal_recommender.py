@@ -200,7 +200,7 @@ if ready_to_process and budget_category is not None:
             recommended_meals.append(meal["name"])
 
 
-# OUTPUT
+# outputs
 if ready_to_process:
 
     if time_of_day == "breakfast":
